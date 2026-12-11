@@ -176,6 +176,39 @@ const projects: Project[] = [
       'Implemented Algorand Testnet payment flow with Pera Wallet signing',
     ],
   },
+  {
+    number: '05',
+    title: 'SmartQuiz AI – Intelligent Quiz Performance Analyzer',
+    subtitle: 'AI-POWERED QUIZ ANALYTICS & PERSONALIZED LEARNING',
+    category: 'AI / MACHINE LEARNING',
+    description:
+      'SmartQuiz AI is an intelligent quiz performance analytics platform built using Flask and Google Gemini. It analyzes quiz results, identifies students\' weak topics, provides personalized improvement recommendations, and offers interactive student and faculty dashboards. It supports CSV uploads, manual data entry, visual analytics, and downloadable reports.',
+    githubUrl:
+      'https://github.com/karthikcompute/SmartQuiz-AI-Intelligent-Quiz-Performance-Analyzer',
+    tech: [
+      'Python',
+      'Flask',
+      'Pandas',
+      'NumPy',
+      'Google Gemini API',
+      'HTML',
+      'CSS',
+      'JavaScript',
+      'Chart.js',
+      'Supabase',
+    ],
+    metrics: [
+      { label: 'PLATFORM', value: 'Student & Faculty' },
+      { label: 'INPUT', value: 'CSV & Manual Entry' },
+      { label: 'INSIGHTS', value: 'Gemini-Powered Analysis' },
+    ],
+    contribution: [
+      'Developed AI-powered quiz analysis and diagnostic insights',
+      'Integrated Google Gemini for personalized improvement recommendations',
+      'Implemented quiz performance analytics and visualizations',
+      'Worked on authentication, database integration, and student/faculty functionality',
+    ],
+  },
 ];
 
 export const ProjectsSection: React.FC = () => {
